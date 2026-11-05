@@ -139,10 +139,14 @@ class Tempo():
 	@property
 	def verbosPrefixo(self):
 		return( {	"sorrir":3,
-					"opor":1, "dispor":3, "apor":1, "antepor":4, "apor":1, "antepor":4, "compor":3, "contrapor":6, "depor":2, "dispor":3, "expor":2, "justapor":5, "propor":3,
+					"opor":1, "supor":2, "dispor":3, "apor":1, "antepor":4, "apor":1, "antepor":4, "compor":3, "contrapor":6, "depor":2, "dispor":3, "expor":2, "justapor":5, "propor":3, "repor":2,
 					"reler":2,
 					"conseguir":3, "prosseguir":4,
 					"sacudir":1,
+					"rever":2, "antever":4,
+					"intervir":5, "convir":3,
+					"desfazer":3,"satisfazer":5,"refazer":2,
+					"conter":3, "entreter":5,"manter":3,
 					"descrever":1,
 					"despedir":3,
 					"gredir":-1, "agredir":1, "transgredir":5, "progredir":3, "regredir":2,
