@@ -18,21 +18,23 @@ I tested it against my textbooks and dictionary, but feel free to contribute and
 - Presente do condicional
 - Presente do subjuntivo
 - Imperativo
+- Perfeito composto
+- Mais que perfeito composto (ter / haver)
+- Futuro simples
+- Futuro composto
+- Infinitivo pessoal simples
+- Participio passado
 ### Options
 - "ter de" + infinitivo
 - "ir" + infinitivo
 ## Unimplemented - TO DO
 ### Tempos
-- Perfeito composto
-- Mais que perfeito
-- Futuro simples
-- Futuro composto
+- Mais que perfeito simples
 - Condicional composto
 - Subjuntivo imperfeito
 - Subjuntivo perfeito
 - Subjuntivo mais que perfeito
 - Subjuntivo futuro 
-- Infinitivo conjugado: impersonal, personal simple, personal composto
+- Infinitivo conjugado: impersonal, personal composto
 - Gerundio: simple, composto
-- Participio
 

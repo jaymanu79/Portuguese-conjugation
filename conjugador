@@ -291,6 +291,13 @@ class Imperfeito(Tempo):
 			return super().terminacao(pessoa)
 
 
+	# "nós" é sempre esdrúxula no imperfeito: o acento cai no radical irregular
+	def radical(self,pessoa):
+		radical=super().radical(pessoa)
+		if (pessoa=="nos" and self._verbo in self.radical_irreg):
+			radical=acentua(radical)
+		return radical
+
 	@property
 	def radical_irreg(self):
 		return( {
@@ -583,6 +590,14 @@ class AllDict(UserDict):
 def allDict(allValue):
 	return AllDict({"all":allValue})
 
+
+# Put an acute accent on the last vowel (ex. tinh -> tính)
+def acentua(radical):
+	for i in range(len(radical)-1,-1,-1): # from the end to the beginning
+		if radical[i] in "aeiou":
+			acento="áéíóú"["aeiou".index(radical[i])]
+			return radical[:i]+acento+radical[i+1:]
+	return radical
 
 ## Main
 
